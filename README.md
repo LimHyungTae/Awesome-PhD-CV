@@ -100,6 +100,9 @@ cd awesome-cv-format
 xelatex cv.tex
 ```
 
+**Need an Academic CV in Word (`.docx`) or Markdown (no LaTeX)?**
+[ats-resume-templates](https://github.com/poetsc/ats-resume-templates) provides MIT-licensed, single-column Academic CV templates for [PhD applications](https://github.com/poetsc/ats-resume-templates/blob/main/templates/docx/Academic-CV-Template-PhD-Application.docx), [Postdoc / faculty roles](https://github.com/poetsc/ats-resume-templates/blob/main/templates/docx/Academic-CV-Template-Postdoc.docx), and [Markdown](https://github.com/poetsc/ats-resume-templates/blob/main/templates/markdown/academic-cv.md) — completely offline, no account needed.
+
 ### 2. Jake's Format (`jakes-format/`)
 
 A clean, single-page resume template by [Jake Gutierrez](https://github.com/sb2nov/resume).
